@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+   
+    <script>
+   
+        function countVowels(sentence) {
+            let count = 0;
+            let vowels = "aeiouAEIOU";
+            for (var i = 0; i < sentence.length; i++) {
+                if (vowels.indexOf(sentence[i]) !== -1) {
+                    count++;
+                }
+            }
+            return count;
+        }
+
+        let input = "Hello World";
+        let result = countVowels(input);
+        document.getElementById("vowel-count").innerHTML =
+            'The number of vowels in "' + input + '" is: ' + result;
+    </script>
+</body>
+</html>
