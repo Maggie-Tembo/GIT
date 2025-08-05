@@ -1,0 +1,459 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+   <script>
+    //Implement a JavaScript program that the demonstrates the creation of different of 
+//variable of different data types supported by the programming language. .........Q1
+  
+    let string = "text";
+let number = 123;
+let boolean = true;
+let nothing = null;
+const pi=3.14;
+let array=[1,3,2];
+
+/*Q2....Implement a JavaScript program that demonstrated the use of the following special 
+//operators. 
+• instanceof 
+• typeof 
+• delete  */
+// operators.js
+// instanceof
+let arr = [1, 2, 3];
+console.log(arr instanceof Array); // true
+
+// typeof
+console.log(typeof "hello"); // "string"
+console.log(typeof 42); // "number"
+
+// delete
+let obj = {prop1: "value1", prop2: "value2"};
+delete obj.prop1;
+console.log(obj); // {prop2: "value2"}
+/* Implement a JavaScript program which demonstrates the use of the following 
+operators. 
+• multiplication (*) 
+• logical and (&&) 
+• ternary operator (.. ? .. : .. ) 
+• increment and decrement operators (++ and ---) */
+// various-operators.js
+// multiplication
+let product = 5 * 6;
+console.log(product); // 30
+
+// logical and
+let a = true, b = false;
+console.log(a && b); // false
+
+// ternary operator
+let age = 20;
+let status = age >= 18 ? "adult" : "minor";
+console.log(status); // "adult"
+
+// increment/decrement
+let count = 0;
+count++;
+console.log(count); // 1
+count--;
+console.log(count); // 0
+/*4. Write a JavaScript program which adds all numbers divisible by 10 from 0 to 200. 
+The program should print the result at the end of the computation.*/
+// sum-divisible-by-10.js
+let sum = 0;
+for (let i = 0; i <= 200; i++) {
+    if (i % 10 === 0) {
+        sum += i;
+    }
+}
+console.log("Sum of numbers divisible by 10 from 0 to 200:", sum);
+/*5. Implement a program which creates a variable called timeOftheDay which can keep 
+values line “morning”, “afternoon”, “evening”. The program then uses the variable to */
+// greeting.js
+let timeOfTheDay = "morning";
+
+// Using if statement
+if (timeOfTheDay === "morning") {
+    console.log("Good morning user");
+} else if (timeOfTheDay === "afternoon") {
+    console.log("Good afternoon user");
+} else if (timeOfTheDay === "evening") {
+    console.log("Good evening user");
+} else {
+    console.log("Hello user");
+}
+
+// Using switch statement
+switch(timeOfTheDay) {
+    case "morning":
+        console.log("Good morning user");
+        break;
+    case "afternoon":
+        console.log("Good afternoon user");
+        break;
+    case "evening":
+        console.log("Good evening user");
+        break;
+    default:
+        console.log("Hello user");
+}/*Implement a JavaScript program which demonstrates the use of break and continue 
+statements in a loop structure. Include a comment explaining their effect in the 
+program. */
+// break-continue.js
+for (let i = 1; i <= 10; i++) {
+    if (i === 5) {
+        continue; // Skip iteration when i is 5
+    }
+    if (i === 8) {
+        break; // Exit loop when i is 8
+    }
+    console.log(i);
+}
+/*
+Output:
+1
+2
+3
+4
+6
+7
+Write a JavaScript program that prints the numbers from 1 to 100. For multiples of 3, 
+print "Fizz" instead of the number. For multiples of 5, print "Buzz" instead of the 
+number. For numbers which are multiples of both 3 and 5, print "FizzBuzz". */
+// fizzbuzz.js
+for (let i = 1; i <= 100; i++) {
+    if (i % 15 === 0) {
+        console.log("FizzBuzz");
+    } else if (i % 3 === 0) {
+        console.log("Fizz");
+    } else if (i % 5 === 0) {
+        console.log("Buzz");
+    } else {
+        console.log(i);
+    }
+}
+/* Implement a JavaScript function which calculates the hypotenuse of a right-angled 
+triangle given two sides (adjacent and opposite). The function takes the two sides, 
+calculates the hypotenuse and returns it. */
+// hypotenuse.js
+function calculateHypotenuse(a, b) {
+    return Math.sqrt(a * a + b * b);
+}
+
+console.log(calculateHypotenuse(3, 4)); 
+/* Implement a JavaScript function that receives a sentence (string) and returns the 
+total number of vowels (a, e, i, o, u) it contains. For example, if the input is "Hello 
+World" the result should be 3. */
+// count-vowels.js
+function countVowels(sentence) {
+    const vowels = ['a', 'e', 'i', 'o', 'u'];
+    let count = 0;
+    
+    for (let char of sentence.toLowerCase()) {
+        if (vowels.includes(char)) {
+            count++;
+        }
+    }
+    
+    return count;
+}
+
+console.log(countVowels("Hello World")); // 3
+// object ,class,function implemementation
+// post-object.js
+// Literal object
+const post = {
+    id: 123456789,
+    author: {
+        userId: "ugyy7gh7",
+        name: "John Doe",
+        profilePicture: "https://url.net/123/pic.jpg"
+    },
+    content: [
+        {mediaType: "image", mediaUrl: "https://url.net/123/pic3.jpg"},
+        {mediaType: "video", mediaUrl: "https://url.net/123/pic4.jpg"}
+    ],
+    engagements: {
+        likes: 254,
+        loves: 34,
+        haha: 67,
+        wow: 23,
+        sad: 0,
+        angry: 0,
+        shares: 45
+    },
+    comments: [
+        {id: "c767", userId: "uytutyt6", text: "Gojasi wa kwathu!", timestamp: "2025-08-04T09:15:00Z"},
+        {id: "c768", userId: "yyytywe", text: "Looking great my dear!", timestamp: "2025-08-04T09:15:00Z"}
+    ],
+    privacy: "public",
+    createdAt: "2025-08-04T08:30:00Z",
+    updatedAt: "2025-08-04T09:00:00Z",
+    tags: ["Alice Wawukali", "James Wantali", "Peter Woyera"]
+};
+
+// Class object
+class Post {
+    constructor(id, author, content, engagements, comments, privacy, createdAt, updatedAt, tags) {
+        this.id = id;
+        this.author = author;
+        this.content = content;
+        this.engagements = engagements;
+        this.comments = comments;
+        this.privacy = privacy;
+        this.createdAt = createdAt;
+        this.updatedAt = updatedAt;
+        this.tags = tags;
+    }
+}
+
+const postClass = new Post(
+    123456789,
+    {
+        userId: "ugyy7gh7",
+        name: "John Doe",
+        profilePicture: "https://url.net/123/pic.jpg"
+    },
+    [
+        {mediaType: "image", mediaUrl: "https://url.net/123/pic3.jpg"},
+        {mediaType: "video", mediaUrl: "https://url.net/123/pic4.jpg"}
+    ],
+    {
+        likes: 254,
+        loves: 34,
+        haha: 67,
+        wow: 23,
+        sad: 0,
+        angry: 0,
+        shares: 45
+    },
+    [
+        {id: "c767", userId: "uytutyt6", text: "Gojasi wa kwathu!", timestamp: "2025-08-04T09:15:00Z"},
+        {id: "c768", userId: "yyytywe", text: "Looking great my dear!", timestamp: "2025-08-04T09:15:00Z"}
+    ],
+    "public",
+    "2025-08-04T08:30:00Z",
+    "2025-08-04T09:00:00Z",
+    ["Alice Wawukali", "James Wantali", "Peter Woyera"]
+);
+
+// Function constructor
+function PostFunc(id, author, content, engagements, comments, privacy, createdAt, updatedAt, tags) {
+    this.id = id;
+    this.author = author;
+    this.content = content;
+    this.engagements = engagements;
+    this.comments = comments;
+    this.privacy = privacy;
+    this.createdAt = createdAt;
+    this.updatedAt = updatedAt;
+    this.tags = tags;
+}
+
+const postFunc = new PostFunc(
+    123456789,
+    {
+        userId: "ugyy7gh7",
+        name: "John Doe",
+        profilePicture: "https://url.net/123/pic.jpg"
+    },
+    [
+        {mediaType: "image", mediaUrl: "https://url.net/123/pic3.jpg"},
+        {mediaType: "video", mediaUrl: "https://url.net/123/pic4.jpg"}
+    ],
+    {
+        likes: 254,
+        loves: 34,
+        haha: 67,
+        wow: 23,
+        sad: 0,
+        angry: 0,
+        shares: 45
+    },
+    [
+        {id: "c767", userId: "uytutyt6", text: "Gojasi wa kwathu!", timestamp: "2025-08-04T09:15:00Z"},
+        {id: "c768", userId: "yyytywe", text: "Looking great my dear!", timestamp: "2025-08-04T09:15:00Z"}
+    ],
+    "public",
+    "2025-08-04T08:30:00Z",
+    "2025-08-04T09:00:00Z",
+    ["Alice Wawukali", "James Wantali", "Peter Woyera"]
+);
+//updating objects
+// update-post.js
+// Add a new comment
+post.comments.push({
+    id: "c769",
+    userId: "newuser123",
+    text: "Great post!",
+    timestamp: new Date().toISOString()
+});
+
+// Increment likes
+post.engagements.likes++;
+
+// Delete one tag
+delete post.tags[0]; // or post.tags.shift();
+
+console.log(post);
+// json conversion
+// json-conversion.js
+// Convert to JSON
+const postJSON = JSON.stringify(post);
+console.log(postJSON);
+
+// Convert back to JS object
+const postObj = JSON.parse(postJSON);
+console.log(postObj);
+/*
+Implement a JavaScript function which receives a sentence (string) and returns the 
+total number of each vowel (a, e, i, o, u) it contains. The function should return an 
+object where each key is a vowel, and each value is the number of times that vowel 
+appears in the string. For example, if you pass the string "Beautiful day at the zoo" 
+the function should return an object like this { a: 3,  e: 2,  i: 1,  o: 2,  u: 2} */
+// count-each-vowel.js
+function countEachVowel(sentence) {
+    const vowels = ['a', 'e', 'i', 'o', 'u'];
+    const result = {a: 0, e: 0, i: 0, o: 0, u: 0};
+    
+    for (let char of sentence.toLowerCase()) {
+        if (vowels.includes(char)) {
+            result[char]++;
+        }
+    }
+    
+    return result;
+}
+
+console.log(countEachVowel("Beautiful day at the zoo"));
+// { a: 3, e: 2, i: 1, o: 2, u: 2 }
+// todos.js
+const todos = [
+    {
+        id: 1, 
+        description: "Buy groceries",
+        dueDate: "2025-08-05",
+        done: false,
+        priority: "high", 
+        createdAt: "2025-08-01T09:00:002"
+    },
+    {
+        id: 2,
+        description: "Finish JavaScript assignment",
+        dueDate: "2025-08-06", 
+        done: false,
+        priority: "medium",
+        createdAt: "2025-08-02T14:30:002"
+    },
+    {
+        id: 3, 
+        description: "Call plumber for kitchen leak",
+        dueDate: "2025-08-04", 
+        done: true,
+        priority: "high",
+        createdAt: "2025-08-01T16:45:002"
+    },
+    {
+        id: 4,
+        description: "Book doctor appointment",
+        dueDate: "2025-08-08",
+        done: false,
+        priority: "low", 
+        createdAt: "2025-08-03T11:15:002"
+    },
+    {
+        id: 5, 
+        description: "Clean the garage",
+        dueDate: "2025-08-10", 
+        done: false,
+        priority: "medium",
+        createdAt: "2025-08-03T18:20:002"
+    }
+];
+
+// a. forEach to print description and due date
+todos.forEach(todo => {
+    console.log(`${todo.description} - Due: ${todo.dueDate}`);
+});
+
+// b. filter to get incomplete todos
+const incompleteTodos = todos.filter(todo => !todo.done);
+console.log(incompleteTodos);
+
+// c. find "Clean the garage"
+const garageTodo = todos.find(todo => todo.description === "Clean the garage");
+console.log(garageTodo);
+/*  Implement a JavaScript program which converts seconds to minutes. The program 
+should prompt the user to enter the seconds, after that do the conversion and alert 
+the user about the results. */
+// seconds-to-minutes.js
+const seconds = prompt("Enter seconds:");
+const minutes = seconds / 60;
+alert(`${seconds} seconds is equal to ${minutes.toFixed(2)} minutes`);
+/* . Implement a JavaScript program which changes the background colour of the html 
+page every 10 seconds. Hint: use the body element. */
+// change-background.js
+const colors = ["#FF5733", "#33FF57", "#3357FF", "#F333FF", "#33FFF3"];
+let currentIndex = 0;
+
+function changeBackground() {
+    document.body.style.backgroundColor = colors[currentIndex];
+    currentIndex = (currentIndex + 1) % colors.length;
+}
+
+setInterval(changeBackground, 10000); // Change every 10 seconds
+/* 5. Implement a JavaScript program which shows the time on a page in real time like in 
+the following example.*/
+
+// real-time-clock.js
+function updateClock() {
+    const now = new Date();
+    const timeString = now.toLocaleTimeString();
+    document.getElementById("clock").textContent = timeString;
+}
+
+setInterval(updateClock, 1000);
+updateClock(); // Initial call
+/*Implement a JavaScript program which gets an h1 and p elements from the html 
+document and updates their content. */
+// update-elements.js
+const heading = document.querySelector("h1");
+const paragraph = document.querySelector("p");
+
+heading.textContent = "Updated Heading";
+paragraph.textContent = "This paragraph content has been updated via JavaScript.";
+/* 17. Copy the array and its data in figure 3 and implement a JavaScript program which 
+loops through each element in the array and does the following. 
+d. Creates an <h1> element 
+e. Sets the styles (use the given styles) 
+f. 
+Adds the element to the page. 
+The result should be like the following.  */
+// create-elements.js
+const todos = [
+    "Buy groceries",
+    "Finish JavaScript assignment",
+    "Call plumber for kitchen leak",
+    "Book doctor appointment",
+    "Clean the garage"
+];
+
+todos.forEach(todo => {
+    const h1 = document.createElement("h1");
+    h1.className = "h";
+    h1.textContent = todo;
+    document.body.appendChild(h1);
+});
+
+
+
+
+
+
+   </script> 
+</body>
+</html>
