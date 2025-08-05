@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <div id="vowel-count-object"></div>
+    <script>
+        
+        function countEachVowel(sentence) {
+            let vowels = { a: 0, e: 0, i: 0, o: 0, u: 0 };
+            for (let i = 0; i < sentence.length; i++) {
+                let ch = sentence[i].toLowerCase();
+                if (vowels.hasOwnProperty(ch)) {
+                    vowels[ch]++;
+                }
+            }
+            return vowels;
+        }
+
+        // Example usage:
+        let input = "Beautiful day at the zoo";
+        let result = countEachVowel(input);
+        document.getElementById("vowel-count-object").innerHTML =
+            'Vowel counts in "' + input + '": ' + JSON.stringify(result);
+    </script>
+</body>
+</html>
