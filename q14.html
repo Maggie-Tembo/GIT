@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        
+        let colors = ["lightblue", "lightgreen", "lightpink", "lightyellow", "lavender", "lightgray", "peachpuff", "khaki"];
+        let index = 0;
+        function changeBackgroundColor() {
+            document.body.style.backgroundColor = colors[index];
+            index = (index + 1) % colors.length;
+        }
+        
+        changeBackgroundColor();
+        setInterval(changeBackgroundColor, 5000);
+    </script>
+</body>
+</html>
